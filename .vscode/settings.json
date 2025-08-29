@@ -3,5 +3,23 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
+  },
+  "java.import.enabled": false,
+  "java.import.gradle.enabled": false,
+  "java.import.maven.enabled": false,
+  "java.completion.enabled": false,
+  "java.referencesCodeLens.enabled": false,
+  "java.format.enabled": false,
+  "java.progressReports.enabled": false,
+  "java.errors.incompleteClasspath.severity": "ignore",
+  "files.watcherExclude": {
+    "**/build/**": true,
+    "**/.gradle/**": true,
+    "**/android/**": true
+  },
+  "search.exclude": {
+    "**/build": true,
+    "**/.gradle": true,
+    "**/android": true
   }
 }
